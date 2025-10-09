@@ -1,4 +1,9 @@
-#include <bits/stdc++.h>
+#include <iostream>   // for cout, endl
+#include <vector>     // for vector
+#include <queue>      // for priority_queue
+#include <set>        // for set
+#include <algorithm>  // for reverse
+#include <cmath>      // for abs
 using namespace std;
 
 struct Node {

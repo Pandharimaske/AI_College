@@ -51,7 +51,7 @@ int main() {
     vector<Rule> rules = {
         {"A", "C", "E"}, // Rule 1: IF A and C THEN E
         {"E", "C", "D"}, // Rule 2: IF E and C THEN D
-        {"D", "C", "B"}  // Rule 3: IF D and C THEN B
+        {"D", "C", "G"}  // Rule 3: IF D and C THEN B
     };
 
     // The goal we want to prove
